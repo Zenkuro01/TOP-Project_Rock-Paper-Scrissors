@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, sans-serif;
+  color: rgb(45, 45, 45);
+}
+
+body {
+  background-color: rgb(255, 250, 250);
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 600px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 75px auto;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+}
+
+.scoreboard-container {
+  display: flex;
+  gap: 12px;
+}
+
+.score-card {
+  width: 200px;
+  height: 100px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 600;
+}
+
+.score {
+  padding: 10px;
+  font-size: 32px;
+  color: rgb(70, 70, 70);
+}
+
+.options-container {
+  margin: 50px auto;
+  display: flex;
+  gap: 32px;
+}
+
+.option-card {
+  height: 200px;
+  width: 140px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.option-btn {
+  width: 140px;
+  height: 140px;
+
+  font-size: 75px;
+  line-height: 100%;
+
+  background-color: white;
+  border: 1px solid rgb(175, 175, 175);
+  border-radius: 50px;
+  padding: 10px;
+}
+
+.option-btn:hover {
+  border: 1px solid rgb(40, 40, 40);
+}
+
+.option-text {
+  margin: 8px auto;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.computer-option-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.winner {
+  background-color: rgb(59, 223, 37);
+  font-weight: 600;
+  font-size: 32px;
+  padding: 16px 64px;
+  border-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.lost {
+  background-color: red;
+}
